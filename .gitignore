@@ -1,0 +1,66 @@
+# Dependencies
+dist
+node_modules
+yarn.lock
+
+# Build
+dist
+build
+
+# Editor
+.idea
+.vscode
+
+# Logs
+logs
+
+# Other
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.temp
+
+# IDE
+.idea
+.vscode
+
+# Build
+build
+dist
+
+# Logs
+logs
+
+# Other
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.temp
+
+# Editor
+.idea
+.vscode
+
+# Dependencies
+dist
+node_modules
+yarn.lock
+
+# Build
+dist
+build
+
+# Logs
+logs
+
+# Other
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.temp
